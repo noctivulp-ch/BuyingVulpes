@@ -36,6 +36,12 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+
+        // Variante de demostración (`--android-project-arg=demo=true`): otra app con
+        // otro id y otro nombre, que se instala al lado de la real sin tocar sus datos.
+        val demo = project.hasProperty("demo")
+        if (demo) applicationIdSuffix = ".demo"
+        manifestPlaceholders["appLabel"] = if (demo) "BuyingVulpes Demo" else "BuyingVulpes"
     }
 
     signingConfigs {
