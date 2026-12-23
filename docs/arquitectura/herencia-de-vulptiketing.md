@@ -20,7 +20,7 @@ reutilizables en la documentación interna de NoctiVulp.
 | **Fuentes Noto con ₡ en el PDF** | ✅ | Copiadas de tiketing (`assets/fonts/`) |
 | **Libros rodantes (SQLite adjuntable)** — la "máquina de escribir" | ✅ | Un libro por año, ADR 0007. Primero se dejó fuera por volumen; el dueño lo corrigió: es longevidad, no rendimiento. Y acá los cerrados se leen sin restaurar, que en tiketing quedó pendiente |
 | **Harness flutter_driver + MCP** | ❌ | Cuando haya aparato real |
-| **Wulfenite-UI** (laca, pozos, retícula, rail, diálogo, iconos, foco) | ✅ | `wulf_flutter` por ruta, acento jade. Es la primera app que nace con la librería |
+| **Wulfenite-UI** (laca, pozos, retícula, rail, diálogo, iconos, foco) | ✅ | `wulf_flutter` por git, acento jade. Es la primera app que nace con la librería |
 | **Ajustes**: tema, acento, efectos apagables | ✅ | `shared_preferences`, no SQLite |
 | **Docs locales + Gherkin + `TODO.md` + vault** | ✅ | Desde el primer commit |
 | **Pruebas de pantalla con SQLite real** | ✅ | `runAsync` y cuadros con tiempo real (`test/pantallas_test.dart`); nació acá |

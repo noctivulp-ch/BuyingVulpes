@@ -3,7 +3,7 @@
 | Capa | Elección | Por qué |
 |---|---|---|
 | UI | Flutter 3.44, Material 3 | Mismo stack que VulpTiketing: una sola forma de hacer las cosas en la casa |
-| Diseño | `wulf_flutter` (`#Libs/wulfenite_ui/flutter`) | La librería de diseño de la casa: laca, pozos, retícula, rail, diálogo con sus reglas. Esta es la primera app que nace ya con ella |
+| Diseño | `wulf_flutter` (repo git `wulfenite_ui`, carpeta `flutter`) | La librería de diseño de la casa: laca, pozos, retícula, rail, diálogo con sus reglas. Esta es la primera app que nace ya con ella |
 | Acento | Jade | Otra app de la misma familia; en el mismo teléfono que VulpTiketing (oro) tiene que distinguirse de un vistazo |
 | Estado | Riverpod 2 | Un Notifier por entidad, providers derivados para presentación — ver [gestión de estado](gestion-estado.md) |
 | Datos | SQLite (`sqflite`, `sqflite_common_ffi` en escritorio) | Local, sin cuenta, sin red. Una lista de compras no necesita servidor |

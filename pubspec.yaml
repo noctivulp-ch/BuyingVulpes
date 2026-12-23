@@ -26,7 +26,10 @@ dependencies:
 
   # La librería de diseño de la casa: laca, pozos, retícula y sus reglas.
   wulf_flutter:
-    path: "../#Libs/wulfenite_ui/flutter"
+    git:
+      url: https://github.com/noctivulp-ch/wulfenite_ui.git
+      path: flutter
+      ref: e36dbe3ecfe18612a1500a6a2ad62a7a9e4abf6c
 
 dev_dependencies:
   flutter_test:

@@ -837,9 +837,11 @@ packages:
   wulf_flutter:
     dependency: "direct main"
     description:
-      path: "../#Libs/wulfenite_ui/flutter"
-      relative: true
-    source: path
+      path: flutter
+      ref: e36dbe3ecfe18612a1500a6a2ad62a7a9e4abf6c
+      resolved-ref: e36dbe3ecfe18612a1500a6a2ad62a7a9e4abf6c
+      url: "https://github.com/noctivulp-ch/wulfenite_ui.git"
+    source: git
     version: "0.1.0"
   xdg_directories:
     dependency: transitive

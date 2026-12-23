@@ -9,7 +9,7 @@ apps que vienen". Esta es la primera.
 
 ## Decisión
 
-Dependencia por ruta a `#Libs/wulfenite_ui/flutter`. Se usan `WulfBandeja`
+Dependencia git al repo público de Wulfenite, fijada a un commit. Se usan `WulfBandeja`
 (por el tema), `WulfPozo`, `WulfDialogo`/`WulfAcciones`, `WulfRail`,
 `WulfIcono`, `WulfFalla`, `mostrarAviso`, tokens de espaciado y radio.
 Acento **jade**.
@@ -26,6 +26,13 @@ Acento **jade**.
 - Lo que la librería no trae (barra de navegación inferior, casillas de
   lista, calendario) se hace con Material temado por el `ColorScheme` de
   Wulfenite. Si alguna pieza se repite en otra app, se sube a la librería.
-- El paquete se resuelve por ruta relativa; el repo de BuyingVulpes no es
-  autosuficiente sin `#Libs`. Es lo mismo que pasa con VulpTiketing y está
-  asumido en el workspace.
+- Al principio el paquete se resolvía por ruta relativa y nadie más podía
+  compilar el repo. Desde el 2026-12-23 es dependencia git: cada versión
+  publicada tiene que poder reconstruirse desde su tag (GPL), y por eso se fija
+  un commit y no la rama `main`.
+- **Actualizar Wulfenite:** subir el cambio a su repo, poner el commit nuevo en
+  `ref` de `pubspec.yaml` y ejecutar `flutter pub get`.
+- **Probar un cambio de Wulfenite sin subirlo:** crear `pubspec_overrides.yaml`
+  (ignorado por git) con `dependency_overrides: {wulf_flutter: {path: ...}}`.
+  Al terminar, borrarlo y repetir `flutter pub get`: mientras existe,
+  `pubspec.lock` apunta a la ruta local y no se debe subir.

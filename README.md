@@ -49,8 +49,8 @@ calendario con su desglose en PDF.
 ## Requisitos
 
 - Flutter 3.x (Dart ≥ 3.9).
-- La librería **Wulfenite UI**, de NoctiVulp, clonada en `../#Libs/wulfenite_ui` (ruta indicada
-  en `pubspec.yaml`).
+- Git: la librería [Wulfenite UI](https://github.com/noctivulp-ch/wulfenite_ui), de NoctiVulp, se
+  descarga sola con `flutter pub get`.
 
 ## Puesta en marcha
 
